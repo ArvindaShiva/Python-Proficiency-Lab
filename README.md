@@ -1,49 +1,72 @@
-# Python Proficiency Lab 🐍
+# Python Proficiency Lab
 
-A hands-on Python learning repository focused on strengthening programming fundamentals through practical implementation and progressively challenging mini-projects.
+A hands-on Python learning repository focused on strengthening programming fundamentals through practical implementation, problem-solving exercises, and progressively challenging mini-projects.
 
-## 🎯 Objectives
+## Objectives
 
-- Refresh and strengthen Python fundamentals.
+- Strengthen Python programming fundamentals.
 - Develop independent problem-solving and coding skills.
-- Understand object-oriented programming and modular development.
-- Learn exception handling, file handling and data processing.
+- Understand data structures, object-oriented programming, and modular development.
+- Learn exception handling, file handling, and data processing.
 - Build practical applications using Python.
 - Maintain well-documented implementations for future reference.
 
-## 📚 Learning Roadmap
+## Learning Roadmap
 
 | Phase | Topics | Status |
 |---|---|---|
-| 00 | Python Fundamentals | 🔄 In Progress |
-| 01 | Data Structures | ⏳ Upcoming |
-| 02 | Functions and Modules | ⏳ Upcoming |
-| 03 | Object-Oriented Programming | ⏳ Upcoming |
-| 04 | Exception Handling | ⏳ Upcoming |
-| 05 | File Handling | ⏳ Upcoming |
-| 06 | Practical Mini-Projects | ⏳ Upcoming |
-| 07 | Advanced Python | ⏳ Upcoming |
+| 00 | Python Fundamentals | Completed |
+| 01 | Data Structures | Completed |
+| 02 | Functions and Modules | Upcoming |
+| 03 | Object-Oriented Programming | Upcoming |
+| 04 | Exception Handling | Upcoming |
+| 05 | File Handling | Upcoming |
+| 06 | Practical Mini-Projects | In Progress |
+| 07 | Advanced Python | Upcoming |
 
-## 🚀 Mini-Projects
+### Module 00 – Python Fundamentals
+
+- Syntax and Indentation
+- Variables and Data Types
+- Type Conversion
+- Input and Output
+- Operators
+- Conditional Statements
+- Loops
+- Basic Problem Solving
+
+**Status: Completed**
+
+### Module 01 – Data Structures
+
+- Lists
+- Tuples
+- Sets
+- Dictionaries
+
+**Status: Completed**
+
+## Mini-Projects
 
 | Project | Concepts | Status |
 |---|---|---|
-| Smart Calculator | Functions, loops, conditions, exceptions | 🔄 In Progress |
-| Student Management System | Lists, dictionaries, CRUD | Planned |
-| Expense Tracker | File handling, CSV, JSON | Planned |
+| Smart Calculator | Functions, loops, conditions, arithmetic operations | Completed |
+| Student Management System | Lists, dictionaries, CRUD operations | Completed |
+| Expense Tracker | Lists, dictionaries, CRUD operations, basic expense analytics | In Progress |
 | Employee Management System | OOP, inheritance, encapsulation | Planned |
 | Inventory Manager | Modules, CRUD, data persistence | Planned |
 | Employee Report Manager | Data processing, validation, automation | Planned |
 
-## 🛠️ Technology
+## Technology
 
-- Language: Python
-- IDE: Visual Studio Code
-- Version Control: Git and GitHub
+- **Language:** Python
+- **IDE:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
-## 📖 Documentation Standards
+## Documentation Standards
 
-Every project will include:
+Every module and project aims to include:
+
 - Problem statement and objectives
 - Concepts and techniques used
 - Implementation details
@@ -51,14 +74,10 @@ Every project will include:
 - Sample input and output
 - Edge cases and possible improvements
 
-## 📈 Learning Philosophy
+## Learning Philosophy
 
-Learn → Implement → Test → Document → Refactor.
+**Learn → Implement → Test → Document → Refactor**
 
-The goal is not merely to understand Python syntax, but to develop the ability to independently design, implement and maintain Python applications.
+**Repository Status:** Actively developing
 
----
-
-**Status:** Actively developing 🚧
-
-*This repository serves as my personal Python reference library and practical programming portfolio.*
+This repository serves as my Python learning workspace, personal reference library, and practical programming portfolio.
